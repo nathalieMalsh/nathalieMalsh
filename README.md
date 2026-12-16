@@ -1,6 +1,6 @@
 # Всем привет! 👋
 
-🤎 Меня зовут Наталия. Я специалист с лингвистическим образованием и опытом разработки IT-проектов.
+🌸 Меня зовут Наталия. Я специалист с лингвистическим образованием и опытом разработки IT-проектов.
 
 - прошла обучение в [Hexlet](https://ru.hexlet.io/) по программе «Фронтенд-разработчик», где успешно выполнила 4 учебных проекта
 - с декабря 2025 по май 2026 принимала участие в разработке коммерческого проекта **Hexlet CV**
@@ -41,7 +41,7 @@
 | [**Игры разума**](https://github.com/nathalieMalsh/frontend-project-44) | Набор из пяти консольных математических игр с интерактивным интерфейсом. | **JavaScript (ES6+), Node.js, npm, ES-модули (ESM), readline-sync, ESLint, Makefile, Qlty/Code Climate** |
 
 
-## ✉️ Как со мной связаться
+## 💌 Как со мной связаться
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/nathalie2841)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nmalysheva99@yandex.ru)
 
